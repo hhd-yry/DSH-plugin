@@ -1,0 +1,17 @@
+# Godot
+.godot/
+.import/
+*.translation
+export_presets.cfg
+build/
+dist/
+*.pck
+
+# 截图输出
+shots/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
